@@ -57,13 +57,13 @@ const Items = () => {
 				Our Menu
 			</h1>
 			{/* Filter */}
-			<div className="inilne-flex p-1 bg-surface-container rounded-full font-body text-sm mb-2">
+			<div className="flex justify-around p-1 bg-surface-container rounded-full font-body text-sm mb-2">
 				<button
 					onClick={() => {
 						setFilterFavorites(false);
 						setCurrentPage(1);
 					}}
-					className={`px-6 py-2 rounded-full transition-all ${
+					className={`px-6 py-2 w-full rounded-full transition-all ${
 						!filterFavorites
 							? "bg-primary text-white shadow-sm"
 							: "text-on-surface-variant hover:text-on-surface"
@@ -76,7 +76,7 @@ const Items = () => {
 						setFilterFavorites(true);
 						setCurrentPage(1);
 					}}
-					className={`px-6 py-2 rounded-full transition-all flex items-center gap-2 ${
+					className={`px-6 py-2 w-full rounded-full transition-all gap-2 ${
 						filterFavorites
 							? "bg-primary text-white shadow-sm"
 							: "text-on-surface-variant hover:text-on-surface"
