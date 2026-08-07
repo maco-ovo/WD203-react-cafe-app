@@ -1,5 +1,6 @@
 import { useNavigate } from "react-router";
 import { useCart } from "../context/CartContext";
+import { ArrowRightIcon, CloseIcon } from "./Icons";
 
 const Sidebar = () => {
 	const { cart, removeFromCart, totalPrice, isShown, toggleSidebar } =
@@ -31,22 +32,10 @@ const Sidebar = () => {
 					</h2>
 					<button
 						onClick={toggleSidebar}
-						className="text-tertiary hover:text-primary transition-colors p-2 -mr-2"
+						className="text-tertiary hover:text-primary transition-colors p-2 -mr-2 cursor-pointer"
 						aria-label="Close cart"
 					>
-						<svg
-							className="w-6 h-6"
-							fill="none"
-							stroke="currentColor"
-							viewBox="0 0 24 24"
-						>
-							<path
-								strokeLinecap="round"
-								strokeLinejoin="round"
-								strokeWidth={1.5}
-								d="M6 18L18 6M6 6l12 12"
-							/>
-						</svg>
+						<CloseIcon className="w-6 h-6" />
 					</button>
 				</div>
 
@@ -115,10 +104,10 @@ const Sidebar = () => {
 									onClick={() => handleNavigate("/checkout")}
 									className="w-full py-4 rounded-full bg-primary text-white font-body font-semibold transition-all hover:shadow-glow hover:scale-[1.02] active:scale-95 flex justify-center items-center gap-2"
 								>
-									Checkout　→
+									Checkout <ArrowRightIcon className="w-5 h-5" />
 								</button>
 							</div>
-						</div> 
+						</div>
 					</>
 				)}
 			</aside>

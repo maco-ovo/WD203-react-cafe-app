@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import heroImg from "../assets/hero-img.jpg";
+import { ArrowRightIcon } from "../components/Icons";
 
 const Home = () => {
 	return (
@@ -31,7 +32,7 @@ const Home = () => {
 					to="/items"
 					className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-white font-body font-semibold rounded-full transition-all hover:scale-[1.02] hover:shadow-glow"
 				>
-					Order Now 　→
+					Order Now <ArrowRightIcon className="w-5 h-5" />
 				</Link>
 			</div>
 		</div>

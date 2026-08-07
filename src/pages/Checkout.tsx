@@ -1,5 +1,6 @@
 import { useNavigate } from "react-router";
 import { useCart } from "../context/CartContext";
+import { CheckIcon } from "../components/Icons";
 
 const Checkout = () => {
 	const { cart, totalPrice, taxAmount, finalTotal, clearCart } = useCart();
@@ -70,7 +71,7 @@ const Checkout = () => {
 					onClick={handleConfirm}
 					className="w-full flex items-center justify-center gap-2 bg-secondary text-white font-body font-semibold text-lg py-4 rounded-xl transition-transform active:scale-[0.98] hover:shadow-lg"
 				>
-					Confirm Order　☑︎
+					Confirm Order <CheckIcon className="h-5 w-5" />
 				</button>
 			</div>
 		</div>

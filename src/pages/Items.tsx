@@ -2,6 +2,12 @@ import { useEffect, useState } from "react";
 import { type Product, type RawProduct } from "../types/productTypes";
 import { Link } from "react-router";
 import { useFavorite } from "../context/FavoriteContext";
+import {
+	ChevronLeftIcon,
+	ChevronRightIcon,
+	HeartIcon,
+	HeartSolidIcon,
+} from "../components/Icons";
 
 const Items = () => {
 	const [products, setProducts] = useState<Product[]>([]);
@@ -47,11 +53,11 @@ const Items = () => {
 
 	return (
 		<div className="py-8 md:py-12">
-			<h1 className=" text-center mb-12 font-display text-4xl md:text-5xl text-on-background mb-4">
+			<h1 className=" text-center mb-12 font-display text-4xl md:text-5xl text-on-background">
 				Our Menu
 			</h1>
 			{/* Filter */}
-			<div className="inilne-flex p-1 bg-surface-container rounded-full font-body text-sm">
+			<div className="inilne-flex p-1 bg-surface-container rounded-full font-body text-sm mb-2">
 				<button
 					onClick={() => {
 						setFilterFavorites(false);
@@ -88,19 +94,7 @@ const Items = () => {
 					className="flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface hover:bg-primary hover:text-white disabled:opacity-30 disabled:hover:bg-surface-container-high disabled:hover:text-on-surface disabled:cursor-not-allowed transition-colors"
 					aria-label="Previous page"
 				>
-					<svg
-						className="w-5 h-5"
-						fill="none"
-						stroke="currentColor"
-						viewBox="0 0 24 24"
-					>
-						<path
-							strokeLinecap="round"
-							strokeLinejoin="round"
-							strokeWidth={2}
-							d="M15 19l-7-7 7-7"
-						/>
-					</svg>
+					<ChevronLeftIcon className="w-5 h-5" />
 				</button>
 
 				<span className="text-sm font-semibold tracking-widest text-tertiary">
@@ -113,19 +107,7 @@ const Items = () => {
 					className="flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface hover:bg-primary hover:text-white disabled:opacity-30 disabled:hover:bg-surface-container-high disabled:hover:text-on-surface disabled:cursor-not-allowed transition-colors"
 					aria-label="Next page"
 				>
-					<svg
-						className="w-5 h-5"
-						fill="none"
-						stroke="currentColor"
-						viewBox="0 0 24 24"
-					>
-						<path
-							strokeLinecap="round"
-							strokeLinejoin="round"
-							strokeWidth={2}
-							d="M9 5l7 7-7 7"
-						/>
-					</svg>
+					<ChevronRightIcon className="w-5 h-5" />
 				</button>
 			</div>
 
@@ -143,19 +125,11 @@ const Items = () => {
 								className="absolute top-3 right-3 z-20 p-2.5 rounded-full bg-white/80 backdrop-blur-md shadow-md text-error transition-transform hover:scale-110 active:scale-95"
 								aria-label="Toggle favorite"
 							>
-								<svg
-									className="w-5 h-5"
-									fill={favoriteStatus ? "currentColor" : "none"}
-									stroke="currentColor"
-									viewBox="0 0 24 24"
-								>
-									<path
-										strokeLinecap="round"
-										strokeLinejoin="round"
-										strokeWidth={2}
-										d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
-									/>
-								</svg>
+								{favoriteStatus ? (
+									<HeartSolidIcon className="w-5 h-5" />
+								) : (
+									<HeartIcon className="w-5 h-5" />
+								)}
 							</button>
 							<Link
 								to={`/items/${p.id}`}
