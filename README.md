@@ -1,5 +1,7 @@
 # React Final Project - Cafe App
 
+URL [ https://203-final-react-cafe-app.netlify.app/ ] 
+
 ## Description
 
 This is your final React project. It is an **individual** project. You will build a cafe ordering app using the **`products.json` file provided to you** - everyone builds against the same data and the same requirements, and is graded against the checklist below.
@@ -81,10 +83,10 @@ Deploy early - don't leave hosting for the last hour.
 
 ## Grading
 
-| Area | Weight |
-| --- | --- |
-| Cart Context (sidebar, add/remove, checkout flow) | 35% |
-| Routing + pages | 25% |
-| Data loading, pagination, folder structure & code quality | 20% |
-| Hosted, working, submitted correctly | 20% |
-| Bonus (favorites) | up to +10% |
+| Area                                                      | Weight     |
+| --------------------------------------------------------- | ---------- |
+| Cart Context (sidebar, add/remove, checkout flow)         | 35%        |
+| Routing + pages                                           | 25%        |
+| Data loading, pagination, folder structure & code quality | 20%        |
+| Hosted, working, submitted correctly                      | 20%        |
+| Bonus (favorites)                                         | up to +10% |
